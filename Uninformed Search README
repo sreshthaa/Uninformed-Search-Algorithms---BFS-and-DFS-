@@ -1,0 +1,33 @@
+Uninformed Search Algorithms - BFS and DFS (Breadth and Depth First Search)
+
+-> Uninformed search algorithms explore the state space without additional domain knowledge.
+->As an implementation example,the Missionaries and Cannibals problem has been be used.
+
+Missionaries and Cannibals Problem : 
+Problem Statement : Three missionaries and three cannibals are on the left side of a river and need to cross to the right side using a boat.
+
+Constraints:
+The boat can carry at most two people at a time.
+The boat cannot cross the river by itself; at least one person must be in it.
+At any point, if the number of cannibals exceeds the number of missionaries on either side, the missionaries will be eaten.
+The goal is to safely move all missionaries and cannibals to the right side of the river.
+
+State Representation :  
+-> state is represented as: (M, C, Boat)
+Where : 
+M = number of missionaries on left side
+C = number of cannibals on left side
+Boat = boat position (0 = left, 1 = right)
+
+-> Initial State : (3,3,0)
+-> Goal State : (0,0,1)
+
+
+Comparing BFS and DFS : 
+
+Feature	             BFS	                 DFS
+Data Structure	     Queue	               Stack
+Search Method	   Level by level	      Deep exploration
+Completeness	     Complete	            Not always
+Memory Usage	       High                  Low
+Optimal Path	       Yes                    No
